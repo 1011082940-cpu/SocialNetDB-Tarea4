@@ -1,4 +1,4 @@
-# SocialNetDB – Tarea 4: Almacenamiento y Consultas en MongoDB
+# SocialNetDB – Tarea 4: Redes
 
 Este repositorio contiene la solución completa de la Tarea 4 del curso Big Data,
 donde se implementa una base de datos NoSQL utilizando MongoDB para simular una
@@ -90,4 +90,5 @@ Curso: Big Data
 Año: 2025
 
 ---
+
 
