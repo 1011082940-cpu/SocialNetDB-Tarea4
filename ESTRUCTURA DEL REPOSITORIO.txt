@@ -1,0 +1,20 @@
+SocialNetDB-Tarea4/
+│
+├── data/
+│   ├── users.json
+│   ├── posts.json
+│   └── comments.json
+│
+├── consultas/
+│   ├── consultas_basicas.md
+│   ├── consultas_filtros.md
+│   ├── consultas_agregaciones.md
+│
+├── documentacion/
+│   └── Informe_Tarea4_SocialNetDB.pdf  (tu informe final)
+│
+├── src/
+│   ├── generate_data.js
+│   └── generate_data.py
+│
+└── README.md
